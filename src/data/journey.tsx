@@ -34,6 +34,18 @@ export const journey_data = [
     ),
   },
   {
+    date: "Nov 2026 - Present",
+    role: "Backend Developer Intern at Umbrella Protection System",
+    content: (
+      <p>
+        I use Postman and MongoDB Compass to debug API requests, database
+        queries, and validation errors. I also work on date filters, worklog
+        calculations, and MongoDB aggregation pipelines for task and
+        vulnerability reports.
+      </p>
+    ),
+  },
+  {
     date: "Projects",
     role: "Backend and Full-Stack Applications",
     content: (

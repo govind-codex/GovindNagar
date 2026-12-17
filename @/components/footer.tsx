@@ -52,7 +52,7 @@ function StoryFooter() {
       <div className="border-t border-dashed border-border/60 pt-10">
         <div className="flex flex-col gap-8 sm:flex-row sm:items-start sm:justify-between">
           <div className="space-y-4">
-            <TransitionLink href="/" className="inline-block">
+            <TransitionLink href="/" aria-label="Go to home page" title="Home Page" className="inline-block">
               <Logo className="h-7 w-auto" />
             </TransitionLink>
             <p className="max-w-xs text-sm leading-relaxed text-muted-foreground">
@@ -94,7 +94,7 @@ function MinimalFooter() {
     <footer className="w-full mx-auto max-w-3xl px-6 py-8 mb-20">
       <div className="flex flex-col sm:flex-row items-center justify-between gap-6">
         <div className="flex flex-col sm:flex-row items-center gap-4">
-          <TransitionLink href="/" className="inline-block">
+          <TransitionLink href="/" aria-label="Go to home page" title="Home Page" className="inline-block">
             <Logo className="h-7 w-auto" />
           </TransitionLink>
         </div>
@@ -132,7 +132,7 @@ function StaticFooter() {
       <BlurFade delay={BLUR_FADE_DELAY}>
         <div className="flex justify-between flex-wrap items-start gap-8">
           <div className="space-y-8 @4xl:col-span-1">
-            <TransitionLink href="/" className="inline-block">
+            <TransitionLink href="/" aria-label="Go to home page" title="Home Page" className="inline-block">
               <Logo className="h-9 w-auto" />
             </TransitionLink>
             <p className="text-sm leading-6 text-muted-foreground max-w-sm">
@@ -231,7 +231,7 @@ function DynamicFooter() {
           className="py-12 xl:grid xl:grid-cols-3 xl:gap-8"
         >
           <div className="space-y-6 xl:col-span-1">
-            <TransitionLink href="/" className="inline-block">
+            <TransitionLink href="/" aria-label="Go to home page" title="Home Page" className="inline-block">
               <Logo className="h-9 w-auto" />
             </TransitionLink>
             <p className="text-sm leading-6 text-muted-foreground max-w-xs">
@@ -347,9 +347,11 @@ export function GoToTopButton({ className }: { className?: string }) {
       size="icon_sm"
       rounded="full"
       onClick={handleClick}
+      aria-label="Scroll to top"
       className={cn(className)}
     >
-      <Icon name="arrow-up" />
+      <Icon name="arrow-up" aria-hidden="true" />
+      <span className="sr-only">Scroll to top</span>
     </Button>
   );
 }

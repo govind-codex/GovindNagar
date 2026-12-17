@@ -39,12 +39,12 @@ export const workExperiences = defineDocs({
   docs: {
     schema: frontmatterSchema.extend({
       company: z.string(),
-      href: z.url(),
+      href: z.url().optional(),
       position: z.string(),
       badges: z.array(z.string()).optional(),
       location: z.string(),
-      locationType: z.enum(["Remote", "On-site"]),
-      logoUrl: z.url(),
+      locationType: z.enum(["Remote", "On-site"]).optional(),
+      logoUrl: z.url().optional(),
       startDate: z.string(),
       endDate: z.string().optional(),
       isCurrentEmployer: z.boolean().default(false).optional(),

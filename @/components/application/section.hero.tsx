@@ -330,10 +330,12 @@ function DynamicHero({ orbitData }: { orbitData?: HeroOrbitPayload } = {}) {
               href={link}
               target="_blank"
               rel="noopener noreferrer"
+              aria-label={`Follow on ${key.charAt(0).toUpperCase() + key.slice(1)}`}
               className="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium text-muted-foreground hover:text-foreground hover:bg-accent/60 transition-all duration-200 border border-transparent hover:border-border/50"
             >
               <Icon name={key as IconType} className="size-3.5 shrink-0" />
               <span className="capitalize hidden sm:inline">{key}</span>
+              <span className="sr-only sm:hidden">{key}</span>
             </a>
           ))}
         </div>
@@ -566,10 +568,12 @@ function StaticHero({ orbitData }: { orbitData?: HeroOrbitPayload } = {}) {
                 href={link}
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label={`Follow on ${key.charAt(0).toUpperCase() + key.slice(1)}`}
                 className="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium text-muted-foreground hover:text-foreground hover:bg-accent/60 transition-all duration-200 border border-transparent hover:border-border/50"
               >
                 <Icon name={key as IconType} className="size-3.5 shrink-0" />
                 <span className="capitalize hidden sm:inline">{key}</span>
+                <span className="sr-only sm:hidden">{key}</span>
               </a>
             ))}
           </div>

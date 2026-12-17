@@ -248,20 +248,16 @@ export function ExperienceItem({ experience }: { experience: WorkExperienceType 
               )} {` - `}
               {experience.position}
             </h3>
-            <div className="flex items-center gap-2 text-sm text-muted-foreground">
-              {experience.locationType && (
-                <>
-                  <dl>
-                    <dt className="sr-only">Work Mode </dt>
-                    <dd>{experience.locationType}</dd>
-                  </dl>
+            <div className="flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
+              <dl>
+                <dt className="sr-only">Work location</dt>
+                <dd>{experience.locationType ?? experience.location}</dd>
+              </dl>
 
-                  <Separator
-                    className="data-[orientation=vertical]:h-4"
-                    orientation="vertical"
-                  />
-                </>
-              )}
+              <Separator
+                className="data-[orientation=vertical]:h-4"
+                orientation="vertical"
+              />
 
               <dl>
                 <dt className="sr-only">Employment Period</dt>
@@ -366,7 +362,7 @@ function WorkCard({ work }: { work: WorkExperienceType }) {
               <span className="text-sm font-semibold text-foreground/80">{work.company}</span>
             )}
             <span className="text-muted-foreground/30 text-xs select-none">·</span>
-            <span className="text-xs text-muted-foreground/60 font-mono truncate">{work.locationType}</span>
+            <span className="text-xs text-muted-foreground/60 font-mono truncate">{work.locationType ?? work.location}</span>
           </div>
           <time className="shrink-0 font-mono text-[11px] tabular-nums text-muted-foreground/50" dateTime={work.startDate}>
             {work.startDate} to {work.endDate ?? "Present"}
@@ -440,7 +436,7 @@ function WorkCardMeta({ work, align = "left" }: { work: WorkExperienceType; alig
           ) : (
             <span className="text-sm font-semibold text-foreground/90">{work.company}</span>
           )}
-          <p className="text-[11px] text-muted-foreground/60 font-mono">{work.locationType}</p>
+          <p className="text-[11px] text-muted-foreground/60 font-mono">{work.locationType ?? work.location}</p>
         </div>
       </div>
     </div>

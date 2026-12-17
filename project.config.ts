@@ -114,7 +114,7 @@ const appConfig = {
         "https://x.com/Govindnagar__",
       ],
       jobTitle: "Software Developer",
-      worksFor: { "@type": "Organization", name: "IndoRyque Technologies" },
+      worksFor: { "@type": "Organization", name: "Umbrella Protection System" },
     } as WithContext<ProfilePageSchema>,
   },
 

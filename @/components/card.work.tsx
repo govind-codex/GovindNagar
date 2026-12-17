@@ -59,7 +59,7 @@ export function WorkExperienceCard({ work }: WorkExperienceCardProps) {
             )}
             <span className="text-muted-foreground/30 text-xs select-none">·</span>
             <span className="text-xs text-muted-foreground truncate">
-              {work.locationType}
+              {work.locationType ?? work.location}
             </span>
           </div>
           <time

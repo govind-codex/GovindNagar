@@ -229,7 +229,7 @@ function DynamicIslandNavbar() {
 
         <div className="flex items-center justify-between px-2 pl-4 h-[56px] gap-4">
           <motion.div layoutId="brand-logo">
-            <TransitionLink href="/" title="Home Page">
+            <TransitionLink href="/" title="Home Page" aria-label="Home">
               <Logo size="sm" />
             </TransitionLink>
           </motion.div>
@@ -299,6 +299,7 @@ function StaticNavbar() {
           <TransitionLink
             href="/"
             title="Home Page"
+            aria-label="Home"
             className="flex items-center mr-2 shrink-0"
           >
             <motion.div layoutId="brand-logo">

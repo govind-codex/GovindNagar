@@ -1,6 +1,20 @@
 import type { StoryBeat } from "./story.types";
 
 export const WORK_NARRATION: Record<string, StoryBeat[]> = {
+  "umbrella protection system": [
+    {
+      id: "umbrella-debugging",
+      heading: "API debugging",
+      body: "As a Backend Developer Intern, I use Postman and MongoDB Compass to trace API issues, database query problems, and validation errors.",
+      scene: { kind: "stack", items: ["Postman", "MongoDB Compass", "MongoDB"] },
+    },
+    {
+      id: "umbrella-reports",
+      heading: "Task and vulnerability reports",
+      body: "I build and optimize MongoDB aggregation pipelines to filter, sort, and paginate reports. I also work on date ranges and worklog calculations so task reports reflect the selected period.",
+      scene: { kind: "headline", body: "Tracking task activity across date ranges." },
+    },
+  ],
   "indoryque technologies": [
     {
       id: "indoryque-role",
