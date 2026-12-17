@@ -196,4 +196,4 @@ const appConfig = {
 Object.freeze(appConfig);
 
 export { appConfig };
-export const resume_link = "https://drive.google.com/file/d/1zj_e4I0QD1orfJLxpxUsse7KtpuuDzvY/view?usp=drive_link";
+export const resume_link = "https://drive.google.com/file/d/1wvtsgdLjZ_eezSxvzEeZoVzDjpf8dyfV/view?usp=drive_link";
